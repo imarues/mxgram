@@ -1,13 +1,6 @@
 name: Kira Dylib Fallback Build (macOS Latest)
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'Sources/**'
-      - 'Kira.bundle/**'
-      - 'Makefile'
-      - '.github/workflows/ci-dylib-fallback.yml'
   workflow_dispatch:
 
 permissions:
