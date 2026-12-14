@@ -1,13 +1,6 @@
 name: Kira Dylib Intel Rescue Build
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'Sources/**'
-      - 'Kira.bundle/**'
-      - 'Makefile'
-      - '.github/workflows/ci-dylib-intel.yml'
   workflow_dispatch:
 
 permissions:
